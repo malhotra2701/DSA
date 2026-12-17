@@ -6,15 +6,15 @@ public:
         int high = n;
         while(high-low!=1){
             int mid = low + (high-low)/2;
-            if(nums[mid]<=target){
-                low = mid;
-            }
-            else{
+            if(nums[mid]>=target){
                 high = mid;
             }
+            else{
+                low = mid;
+            }
         }
-        if(low!=-1 && nums[low]==target){
-            return low;
+        if(high!=n && nums[high]==target){
+            return high;
         }
         return low + 1;
     }
