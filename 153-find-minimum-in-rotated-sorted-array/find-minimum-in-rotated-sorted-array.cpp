@@ -7,7 +7,7 @@ public:
         int mid = -1;
         while(low<high){
             mid = low + (high-low)/2;
-            if(arr[mid]>arr[high]){
+            if(arr[mid]>=arr[high]){
                 low = mid + 1;
             }
             else{
