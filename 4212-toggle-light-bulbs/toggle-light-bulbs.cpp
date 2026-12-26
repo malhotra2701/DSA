@@ -8,7 +8,7 @@ public:
         }
         vector<int> res;
         for(int i=0;i<temp.size();i++){
-            if(temp[i]!=0 && temp[i]%2!=0){
+            if(temp[i]%2!=0){
                 res.push_back(i+1);
             }
         }
